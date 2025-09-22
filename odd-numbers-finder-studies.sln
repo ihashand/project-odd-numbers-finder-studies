@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31205.134
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zad1", "Zad1\Zad1.csproj", "{A8753394-844C-465D-9518-35DC40C0A38E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zad1.Tests", "Zad1.Tests\Zad1.Tests.csproj", "{C5073DE2-3E0B-4621-B8F8-B31A51D6AFEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8753394-844C-465D-9518-35DC40C0A38E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8753394-844C-465D-9518-35DC40C0A38E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8753394-844C-465D-9518-35DC40C0A38E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8753394-844C-465D-9518-35DC40C0A38E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5073DE2-3E0B-4621-B8F8-B31A51D6AFEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5073DE2-3E0B-4621-B8F8-B31A51D6AFEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5073DE2-3E0B-4621-B8F8-B31A51D6AFEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5073DE2-3E0B-4621-B8F8-B31A51D6AFEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {128C5473-0C4D-4682-84ED-DCC34D4C1A92}
+	EndGlobalSection
+EndGlobal
